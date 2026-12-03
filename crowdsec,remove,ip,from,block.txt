@@ -1,0 +1,8 @@
+
+#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+#@  
+#@  CROWDSEC REMOVE IP FROM BLOCK DECISION
+#@  
+#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@   2026-12-03[Dec-Thu]10-35AM 
+
+sudo cscli decisions delete --ip 1.2.3.4

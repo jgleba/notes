@@ -1,0 +1,13 @@
+
+#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+#@  
+#@  FIX TASKBAR NOT COMBINING IN WINDOWS 11 25H2
+#@  
+#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@   2026-12-03[Dec-Thu]10-11AM 
+
+Remove-ItemProperty `
+  -Path "HKLM:\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer" `
+  -Name "NoTaskGrouping"
+
+Stop-Process -Name explorer -Force
+Start-Process explorer.exe
